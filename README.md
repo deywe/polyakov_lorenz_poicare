@@ -66,6 +66,7 @@ frame,timestamp,x,y,z,type,size
 
 📁 Organização Automática
 Todos os datasets são organizados em pastas com timestamps:
+https://drive.google.com/drive/folders/1iNZE2dDipyIVkjUfnrA1m49x2-T-OxCf?usp=drive_link
 
 entangled/impossible_1977_YYYYMMDD_HHMMSS/
 ├── entangled_dataset.csv
